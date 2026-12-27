@@ -1,6 +1,6 @@
 cask "shatl" do
-  version "1.0.6"
-  sha256 "7d0b054b43439b6365852785c6bff872226c209a4edac76a6c16774c6a8a4f6d"
+  version "1.0.7"
+  sha256 "8dec2b3c2cef46aa4bc78978bb204cadb5ea511821315a5cdaf8d82197a3043a"
 
   language "de" do
     "Shatl ist nicht mit einem Apple Developer ID-Zertifikat signiert. Deshalb kann macOS den ersten Start blockieren. Öffne Shatl im Ordner „Programme“. Schließe die Warnmeldung, falls sie erscheint. Wähle in den „Systemeinstellungen“ unter „Datenschutz & Sicherheit“ die Option „Dennoch öffnen“ und bestätige, dass du Shatl öffnen möchtest."
