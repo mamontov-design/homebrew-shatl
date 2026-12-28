@@ -1,6 +1,6 @@
 cask "shatl" do
-  version "1.0.7"
-  sha256 "8dec2b3c2cef46aa4bc78978bb204cadb5ea511821315a5cdaf8d82197a3043a"
+  version "1.0.7,9"
+  sha256 "fb6876b5281c35159a5eb12cfdc3a9d7eeea896988f55b54fa75f1ea32c3d661"
 
   language "de" do
     "Shatl ist nicht mit einem Apple Developer ID-Zertifikat signiert. Deshalb kann macOS den ersten Start blockieren. Öffne Shatl im Ordner „Programme“. Schließe die Warnmeldung, falls sie erscheint. Wähle in den „Systemeinstellungen“ unter „Datenschutz & Sicherheit“ die Option „Dennoch öffnen“ und bestätige, dass du Shatl öffnen möchtest."
@@ -24,7 +24,7 @@ cask "shatl" do
     "Shatl 未使用 Apple Developer ID 证书签名，因此 macOS 可能会阻止首次打开。从“应用程序”文件夹打开 Shatl。如果出现警告，请关闭它，然后前往“系统设置”→“隐私与安全性”，点按“仍要打开”。随后确认打开 Shatl。"
   end
 
-  url "https://github.com/mamontov-design/Shatl/releases/download/v#{version}/Shatl.dmg"
+  url "https://github.com/mamontov-design/Shatl/releases/download/v#{version.csv.first}-build.#{version.csv.second}/Shatl.dmg"
   name "Shatl"
   desc "BitTorrent client for Apple Silicon Macs"
   homepage "https://mamontov-design.github.io/Shatl/"
